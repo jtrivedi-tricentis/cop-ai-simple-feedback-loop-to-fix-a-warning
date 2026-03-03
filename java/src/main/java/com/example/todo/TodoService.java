@@ -53,7 +53,7 @@ public class TodoService {
             FileInputStream fis = new FileInputStream(filename);
             byte[] data = new byte[1024];
             fis.read(data);
-            return new String(data, 0);
+            return new String(data, java.nio.charset.StandardCharsets.UTF_8);
         } catch (IOException e) {
         }
         return null;
